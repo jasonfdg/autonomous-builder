@@ -1,0 +1,30 @@
+{
+  "phase": "bootstrap",
+  "phase_started_at": "",
+  "last_updated_at": "",
+  "current_task_index": 0,
+  "total_tasks": 0,
+  "tasks_completed": 0,
+  "tasks_failed": 0,
+  "tasks_blocked": 0,
+  "consecutive_failures": 0,
+  "phase_attempts": {
+    "bootstrap": 0,
+    "intake": 0,
+    "architecture": 0,
+    "planning": 0,
+    "implementation": 0,
+    "verification": 0,
+    "polish": 0,
+    "delivery": 0
+  },
+  "loop_count": 0,
+  "last_drift_check": 0,
+  "decisions_count": 0,
+  "attempt_journal_entries": 0,
+  "blocked_tasks": [],
+  "spec_concerns": [],
+  "low_confidence_decisions": 0,
+  "initial_commit": "",
+  "phase_summary": ""
+}
